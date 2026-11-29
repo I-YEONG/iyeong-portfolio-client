@@ -52,7 +52,7 @@ const ProjectsBox = ({ data }) => {
         <p className="title">{data.name}</p>
         <p className="description">{data.description}</p>
         <p className="goto ">
-          프로젝트 상세보기
+          프로젝트 상세 보기
           <GOTO />
         </p>
       </div>

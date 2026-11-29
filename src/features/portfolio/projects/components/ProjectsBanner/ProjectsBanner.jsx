@@ -70,7 +70,7 @@ const ProjectsBanner = ({ project }) => {
             </div>
             <StackListColor list={project.stacks} />
             <p className="goto">
-              프로젝트 상세보기
+              프로젝트 상세 보기
               <GOTO />
             </p>
           </div>

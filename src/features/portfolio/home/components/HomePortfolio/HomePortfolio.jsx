@@ -174,10 +174,10 @@ const HomePortfolio = () => {
               <div className="reveal-item title">
                 단순한 프로젝트 모음이 아닌,
                 <br />
-                리팩토링을 통한 성능개선 포트폴리오
+                리팩토링을 통한 성능 개선 포트폴리오
               </div>
               <div className="reveal-item caption">
-                여러 프로젝트를 단순히 복사한 것이 아니라, 성능 / 클린코드를 목표로 리팩토링하는 과정을 통해
+                여러 프로젝트를 단순히 복사한 것이 아니라, 성능 / 클린 코드를 목표로 리팩토링하는 과정을 통해
                 <br className="not-mobile" />
                 구식의 코드를 최신 구성으로 바꾸고 성능을 높일 수 있도록 노력한 프로젝트
               </div>
@@ -216,7 +216,7 @@ const HomePortfolio = () => {
               )}
               <p className="reveal-item sub-title">UnivNotice Site</p>
               <div className="reveal-item title">
-                생활속 불편함에서 서비스로,
+                생활 속 불편함에서 서비스로,
                 <br />
                 대학교 홈페이지 공지 알림 서비스
               </div>
