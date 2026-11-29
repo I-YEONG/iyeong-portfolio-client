@@ -51,7 +51,7 @@ const AboutTechnical = () => {
           <p>
             중학교 2학년부터 지금까지, 공부해온 스택의 숙련도를
             <br />
-            한눈에 확인 해 보세요.
+            한눈에 확인해 보세요.
           </p>
         }>
         <section css={aboutTechnicalCss}>
@@ -62,7 +62,7 @@ const AboutTechnical = () => {
                 <>
                   현재 중점적으로 사용하거나
                   <br />
-                  공부중인 기술과 라이브러리입니다.
+                  공부 중인 기술과 라이브러리입니다.
                 </>
               ) : (
                 <>

@@ -124,9 +124,9 @@ const HomeOverview = () => {
                     가지 앱 출시
                   </p>
                   <p className="sub-title">
-                    n 개의 서비스가
+                    {overview?.playStore ?? 0}개의 서비스가
                     <br />
-                    스토어에 출시 됨
+                    스토어에 출시됨
                   </p>
                 </SwiperSlide>
               </Swiper>
@@ -135,7 +135,7 @@ const HomeOverview = () => {
               <p className="title">
                 자세한 내용
                 <br />
-                보러가기
+                보러 가기
               </p>
               <div onClick={() => nav("/about")}>
                 <Button

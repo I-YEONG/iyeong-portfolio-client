@@ -23,7 +23,7 @@ const HomeHero = () => {
         <p className="title-sub">
           일상의 불편함을 찾고, 서비스로서 해결할 수 있는 방법을 찾아
           <br />
-          설계ㆍ개발ㆍ배포 까지 직접 하여 스스로 불편을 해결할 수 있는 개발자입니다.
+          설계ㆍ개발ㆍ배포까지 직접 하여 스스로 불편을 해결할 수 있는 개발자입니다.
         </p>
         {/* 버튼 */}
         <div className="button" onClick={() => nav("/projects")}>

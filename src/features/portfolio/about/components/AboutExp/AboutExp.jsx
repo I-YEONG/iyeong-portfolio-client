@@ -86,7 +86,7 @@ const AboutExp = () => {
         }>
         <div css={aboutExpCss}>
           <div className="row header">
-            <div className="title">활동 명</div>
+            <div className="title">활동명</div>
             {isPc && <div className="type">구분</div>}
             <div className="detail">설명</div>
             {isPc && <div className="period">기간</div>}
@@ -111,7 +111,7 @@ const AboutExp = () => {
                 <div className="detail">{item.detail}</div>
                 {isPc && (
                   <div className="period" style={{ textAlign: item.endDate !== "2099-12-30" ? "center" : "left" }}>
-                    {formatDate(item.startDate)} {item.endDate !== "2099-12-30" ? " - " + formatDate(item.endDate) : " ~ 진행중"}
+                    {formatDate(item.startDate)} {item.endDate !== "2099-12-30" ? " - " + formatDate(item.endDate) : " ~ 진행 중"}
                   </div>
                 )}
                 <div className="note">{item.note}</div>

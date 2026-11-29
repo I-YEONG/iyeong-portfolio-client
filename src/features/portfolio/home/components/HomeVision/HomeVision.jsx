@@ -51,7 +51,7 @@ const HomeVision = () => {
           </div>
           <p className="sub-title">일상의 불편함을 해결하려는 노력을 멈추지 않습니다.</p>
           <p className="caption">
-            univNotice와 CareerHigh처럼 실생활의 문제를 발견하고,
+            univNotice와 Career-Hi처럼 실생활의 문제를 발견하고,
             <br className="not-mobile" />
             이를 기술적으로 구현해 나가는 자기 주도적인 학습과 개발을 지속합니다.
           </p>

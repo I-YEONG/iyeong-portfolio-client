@@ -19,11 +19,11 @@ const AboutBanner = () => {
             Operations
           </div>
           <div className="sub-title">
-            저는 풀스택 및 DevOps 개발자로서, 서비스를 구축 및 배포합
+            저는 서비스의 기획부터 개발과 배포까지 이해하는
             <br />
-            클라우드 인프라 아키텍처 설계 및 CI/CD 파이프라인 자동화부터
+            풀스택 개발자로 성장하는 것을 목표로 합니다.
             <br />
-            섬세한 React 인터페이스, 효율적인 Spring Boot 까지
+            프론트엔드와 백엔드, 클라우드와 배포 자동화를 꾸준히 공부하고 있습니다.
           </div>
         </div>
         <div className="button-box">
